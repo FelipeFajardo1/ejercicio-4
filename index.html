@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple FAQ | devChallenges.io</title>
+  <link rel="icon" href="resources/favicon.ico" sizes="96x96" type="image/x-icon">
+
+  <style>
+    :root {
+      --text-main: #030616;
+      --text-secondary: rgb(55, 65, 81);
+      --accent: #4e80ee;
+      --divider: #d2d5da;
+      --bg: #f8fafc;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: sans-serif;
+      background: var(--bg);
+      color: var(--text-main);
+    }
+
+    header {
+      text-align: center;
+      padding: 4rem 1rem 2rem;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      font-weight: bold;
+      margin-bottom: 0.75rem;
+    }
+
+    header p {
+      font-size: 1rem;
+    }
+
+    main {
+      display: flex;
+      justify-content: center;
+      padding: 2rem;
+    }
+
+    .faq-wrapper {
+      max-width: 600px;
+      width: 100%;
+    }
+
+    .faq-wrapper h2 {
+      font-size: 1.5rem;
+      margin: 2rem 0 1rem;
+    }
+
+    .faq-wrapper p {
+      margin-bottom: 1rem;
+      line-height: 1.5;
+    }
+
+    .faq-wrapper ul,
+    .faq-wrapper ol {
+      padding-left: 1.25rem;
+      margin: 1rem 0;
+    }
+
+    .faq-wrapper li {
+      margin: 0.5rem 0;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:is(:hover, :focus) {
+      text-decoration: underline;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid var(--divider);
+      margin: 2rem 0;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.9rem;
+      margin: 2rem 0;
+      color: var(--text-secondary);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Frequently Asked Questions</h1>
+    <p>Browse through the most frequently asked questions</p>
+  </header>
+
+  <main>
+    <section class="faq-wrapper">
+      <article>
+        <h2>How can I track my order?</h2>
+        <p>You can track your order using the following steps:</p>
+        <ol>
+          <li>Go to the Order Tracking page.</li>
+          <li>Enter your order number and email address.</li>
+          <li>Click on the Track Order button to view the current status of your shipment.</li>
+        </ol>
+        <p>
+          If you encounter any issues, please visit our <br>
+          <a href="/help-center" style="display:block; text-align:center;" aria-label="Navigate to our Help Center page">
+            Help Center
+          </a>
+        </p>
+      </article>
+
+      <hr>
+
+      <article>
+        <h2>What is your return policy?</h2>
+        <p>We offer a 30-day return policy on most items. Here are some key points:</p>
+        <ul>
+          <li><strong>Items must be in original condition:</strong> Unworn, unused, and unwashed.</li>
+          <li><strong>Include original packaging and tags:</strong> All items should be returned with their original packaging and tags.</li>
+          <li><strong>Proof of purchase:</strong> A receipt or proof of purchase is required.</li>
+        </ul>
+        <p>
+          For more detailed information, read our full 
+          <a href="/policy" aria-label="Read our complete Return Policy">Return Policy</a>.
+        </p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    Coded by 
+    <a href="https://github.com/NickEsColR/" aria-label="Visit NickEsColR's GitHub profile">NickEsColR</a> 
+    | Challenge by 
+    <a href="https://www.devchallenges.io?ref=challenge" target="_blank" aria-label="Visit devChallenges.io website (opens in new tab)">devChallenges.io</a>.
+  </footer>
+</body>
+</html>
